@@ -7,7 +7,7 @@ There is a GitHub Action (`publish.yml`) that will push new tagged releases to P
 
 An example of how to trigger it:
 
-```
+```bash
 # Some functional changes
 git add some_file.py
 
