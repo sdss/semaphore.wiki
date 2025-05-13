@@ -11,6 +11,7 @@ An example of how to trigger it:
 git add some_file.py
 git commit -m "descriptive changes"
 git tag -a 0.2.7 -m "Tag change"
+git push
 git push --tags
 ```
 
