@@ -8,7 +8,14 @@ There is a GitHub Action (`publish.yml`) that will push new tagged releases to P
 An example of how to trigger it:
 
 ```
+# Some functional changes
 git add some_file.py
+
+# Now update the version in setup.cfg and __init__.py
+git add setup.cfg
+git add python/sdss_semaphore/__init__.py
+
+# Let's fucking rock
 git commit -m "descriptive changes"
 git tag -a 0.2.7 -m "Tag change"
 git push
