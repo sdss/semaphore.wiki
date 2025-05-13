@@ -22,4 +22,5 @@ git push
 git push --tags
 ```
 
-This will push the new tagged release (0.2.7) to PyPI. 
+This will push the new tagged release (0.2.7) to PyPI, and a corresponding GitHub Action (`release.yml`) will create a new release on GitHub.
+
